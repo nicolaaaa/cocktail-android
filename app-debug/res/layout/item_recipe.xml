@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/recipe_item" android:background="@drawable/number_picker_background" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/left_frame" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:foregroundGravity="center">
+        <ImageView android:layout_gravity="center" android:id="@id/iv_glass" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerInside" android:contentDescription="Glass type" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_glass_outline" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerInside" android:contentDescription="Glass outline" />
+        <ImageView android:layout_gravity="end|bottom" android:id="@id/iv_fruit" android:layout_width="100.0dp" android:layout_height="100.0dp" android:layout_marginBottom="20.0dp" android:scaleType="centerInside" android:contentDescription="Fruit garnish" android:layout_marginEnd="20.0dp" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/right_container" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="2.0" android:paddingStart="12.0dp" android:paddingEnd="4.0dp">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp">
+            <TextView android:textSize="30.0sp" android:textStyle="bold" android:textColor="#333" android:id="@id/tv_recipe_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ID" android:layout_marginEnd="8.0dp" />
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#000" android:id="@id/tv_recipe_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Recipe name" android:layout_weight="1.0" />
+            <Button android:textSize="12.0sp" android:textColor="#000" android:id="@id/btn_delete_recipe" android:padding="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Delete" android:backgroundTint="#ff6b6b" />
+        </LinearLayout>
+        <GridLayout android:id="@id/grid_pumps" android:layout_width="match_parent" android:layout_height="wrap_content" android:rowOrderPreserved="false" android:columnCount="3" android:useDefaultMargins="true" android:alignmentMode="alignMargins">
+            <LinearLayout android:gravity="start" android:orientation="horizontal" android:padding="2.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_columnWeight="1.0">
+                <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="P1" />
+                <TextView android:textSize="14.0sp" android:textColor="#222" android:id="@id/tv_pump1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+            </LinearLayout>
+            <LinearLayout android:gravity="start" android:orientation="horizontal" android:padding="2.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_columnWeight="1.0">
+                <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="P2" />
+                <TextView android:textSize="14.0sp" android:textColor="#222" android:id="@id/tv_pump2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+            </LinearLayout>
+            <LinearLayout android:gravity="start" android:orientation="horizontal" android:padding="2.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_columnWeight="1.0">
+                <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="P3" />
+                <TextView android:textSize="14.0sp" android:textColor="#222" android:id="@id/tv_pump3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+            </LinearLayout>
+            <LinearLayout android:gravity="start" android:orientation="horizontal" android:padding="2.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_columnWeight="1.0">
+                <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="P4" />
+                <TextView android:textSize="14.0sp" android:textColor="#222" android:id="@id/tv_pump4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+            </LinearLayout>
+            <LinearLayout android:gravity="start" android:orientation="horizontal" android:padding="2.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_columnWeight="1.0">
+                <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="P5" />
+                <TextView android:textSize="14.0sp" android:textColor="#222" android:id="@id/tv_pump5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+            </LinearLayout>
+            <LinearLayout android:gravity="start" android:orientation="horizontal" android:padding="2.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_columnWeight="1.0">
+                <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="P6" />
+                <TextView android:textSize="14.0sp" android:textColor="#222" android:id="@id/tv_pump6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+            </LinearLayout>
+        </GridLayout>
+    </LinearLayout>
+</LinearLayout>

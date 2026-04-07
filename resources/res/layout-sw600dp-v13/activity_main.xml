@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:background="@drawable/wood_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/top_buttons" android:padding="10dp" android:layout_width="0dp" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+        <com.google.android.material.button.MaterialButton android:textSize="18sp" android:id="@+id/btn_random" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="8dp" android:text="Spin the Wheel" android:layout_weight="1"/>
+        <Button android:textSize="18sp" android:id="@+id/btn_admin_settings" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="8dp" android:text="Admin Area" android:layout_weight="1"/>
+        <com.google.android.material.button.MaterialButton android:textSize="18sp" android:id="@+id/btn_browse_recipes" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="8dp" android:text="Menu" android:layout_weight="1"/>
+    </LinearLayout>
+    <FrameLayout android:id="@+id/middle_section" android:layout_width="0dp" android:layout_height="0dp" app:layout_constraintBottom_toTopOf="@+id/bottom_section" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/top_buttons">
+        <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@+id/iv_placeholder_container" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="20dp">
+            <ImageView android:id="@+id/iv_placeholder" android:layout_width="match_parent" android:layout_height="0dp" android:src="@drawable/hrt" android:scaleType="fitCenter" android:layout_weight="1" android:contentDescription="Placeholder"/>
+            <TextView android:textSize="16sp" android:textColor="#000000" android:layout_gravity="center_horizontal" android:id="@+id/iv_placeholder_text" android:background="@drawable/number_picker_background" android:padding="20dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@+id/recipe_display_container" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <TextView android:textSize="28sp" android:textColor="#c1e3f2" android:gravity="center" android:id="@+id/tv_recipe_display_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="12dp" android:text="Select a Recipe" android:shadowColor="#000000" android:shadowDx="5" android:shadowDy="5" android:shadowRadius="10"/>
+            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_margin="10dp">
+                <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:id="@+id/iv_glass_display" android:layout_width="wrap_content" android:layout_height="match_parent" android:scaleType="fitStart" android:adjustViewBounds="true" android:contentDescription="Glass type"/>
+                    <ImageView android:id="@+id/iv_glass_outline" android:layout_width="wrap_content" android:layout_height="match_parent" android:scaleType="fitStart" android:adjustViewBounds="true" android:contentDescription="Glass type"/>
+                    <ImageView android:layout_gravity="bottom|right|center_vertical|center_horizontal|center|end" android:id="@+id/iv_fruit_display" android:layout_width="60dp" android:layout_height="60dp" android:layout_marginBottom="5dp" android:scaleType="centerInside" android:adjustViewBounds="true" android:contentDescription="Fruit garnish" android:layout_marginEnd="5dp"/>
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:id="@+id/bottom_section" android:layout_width="0dp" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0">
+        <TextView android:textSize="16sp" android:textColor="#000000" android:gravity="center" android:layout_gravity="center" android:id="@+id/txt_input_display" android:background="@android:drawable/edit_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="20dp" android:text="" android:hint="Enter number"/>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.google.android.material.button.MaterialButton android:textSize="20dp" android:id="@+id/btn_num_1" android:layout_width="0dp" android:layout_height="50dp" android:layout_margin="4dp" android:text="1" android:layout_weight="1"/>
+                <com.google.android.material.button.MaterialButton android:textSize="20dp" android:id="@+id/btn_num_2" android:layout_width="0dp" android:layout_height="50dp" android:layout_margin="4dp" android:text="2" android:layout_weight="1"/>
+                <com.google.android.material.button.MaterialButton android:textSize="20dp" android:id="@+id/btn_num_3" android:layout_width="0dp" android:layout_height="50dp" android:layout_margin="4dp" android:text="3" android:layout_weight="1"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="0dp" android:weightSum="3" android:layout_weight="1">
+                <com.google.android.material.button.MaterialButton android:textSize="20dp" android:id="@+id/btn_num_4" android:layout_width="0dp" android:layout_height="50dp" android:layout_margin="4dp" android:text="4" android:layout_weight="1"/>
+                <com.google.android.material.button.MaterialButton android:textSize="20dp" android:id="@+id/btn_num_5" android:layout_width="0dp" android:layout_height="50dp" android:layout_margin="4dp" android:text="5" android:layout_weight="1"/>
+                <com.google.android.material.button.MaterialButton android:textSize="20dp" android:id="@+id/btn_num_6" android:layout_width="0dp" android:layout_height="50dp" android:layout_margin="4dp" android:text="6" android:layout_weight="1"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="0dp" android:weightSum="3" android:layout_weight="1">
+                <com.google.android.material.button.MaterialButton android:textSize="20dp" android:id="@+id/btn_num_7" android:layout_width="0dp" android:layout_height="50dp" android:layout_margin="4dp" android:text="7" android:layout_weight="1"/>
+                <com.google.android.material.button.MaterialButton android:textSize="20dp" android:id="@+id/btn_num_8" android:layout_width="0dp" android:layout_height="50dp" android:layout_margin="4dp" android:text="8" android:layout_weight="1"/>
+                <com.google.android.material.button.MaterialButton android:textSize="20dp" android:id="@+id/btn_num_9" android:layout_width="0dp" android:layout_height="50dp" android:layout_margin="4dp" android:text="9" android:layout_weight="1"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="0dp" android:weightSum="3" android:layout_weight="1">
+                <com.google.android.material.button.MaterialButton android:id="@+id/btn_num_delete" android:layout_width="0dp" android:layout_height="50dp" android:layout_margin="4dp" android:layout_weight="1" app:icon="@android:drawable/ic_input_delete" app:iconGravity="2" app:iconPadding="0dp"/>
+                <com.google.android.material.button.MaterialButton android:textSize="20dp" android:id="@+id/btn_num_0" android:layout_width="0dp" android:layout_height="50dp" android:layout_margin="4dp" android:text="0" android:layout_weight="1"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/btn_send" android:layout_width="0dp" android:layout_height="50dp" android:layout_margin="4dp" android:layout_weight="1" app:icon="@android:drawable/ic_menu_send" app:iconGravity="2" app:iconPadding="0dp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
